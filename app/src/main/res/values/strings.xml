@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">SAKSHAR AI</string>
+    <string name="app_tagline">Learn Anything, Anytime.</string>
+    <string name="app_creator">Sakshar Jaiswal</string>
+    <string name="ai_not_connected_title">Offline Sample Mode</string>
+    <string name="ai_not_connected_desc">Live AI Tutor is currently offline. Responses shown here are local educational sample explanations.</string>
+</resources>

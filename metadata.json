@@ -1,0 +1,6 @@
+{
+  "name": "SAKSHAR AI",
+  "description": "Mobile-first educational AI platform for Class 1 to Graduation and competitive exam aspirants with Hindi & English AI tutor, study materials, quizzes, and progress tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
